@@ -27,7 +27,7 @@ mindmap
       Store
       Features
     Strategies
-      Order flow imbalance, idea
+      Black Box Flow ST002, idea
       Plug-in contract
       Fixed weight combiner
     Testing

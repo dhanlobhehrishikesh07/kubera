@@ -27,3 +27,6 @@ Added MAPS/: plan board, mind map, data flow and strategy pages, drawn as Mermai
 
 ## 2026-12-27 · Black Box Flow (ST002)
 Owner described the market as a black box: input effects, output effects, tradable model outputs. Added the figure and attribute IDs. Nothing tested.
+
+## 2026-12-27 · One strategy
+Owner decided: Black Box Flow (ST002) is the single strategy and way of thinking. Order flow imbalance (ST001) is now its first module.

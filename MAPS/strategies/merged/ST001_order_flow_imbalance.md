@@ -14,3 +14,5 @@ flowchart LR
 - Why it might work: a thin side of the book gives way more easily.
 - Risks: fake or cancelled orders, missed packets, costs, speed.
 - Pass rule: proposed in E005.
+
+Merged into [ST002](../ST002_black_box_flow.md) on 2026-12-27. Kept for history.
