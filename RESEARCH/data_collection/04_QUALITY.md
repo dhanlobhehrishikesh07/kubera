@@ -38,3 +38,19 @@ Level 4 starts without waiting for the owner to act.
 - Red warnings add a sound and stay until the owner acknowledges them. They clear only after data flows again.
 - A status line always shows the source in use and the time of the last data received, so a frozen collector is visible.
 - A screen warning cannot reach the owner if the PC is off or nobody is near it. A phone alert may be added later.
+
+## One project clock
+The whole project uses one reference: Indian Standard Time as kept by CSIR-NPL, read over NTP. It is free.
+This is not an exchange feed clock. Which server NSE and BSE use themselves is not confirmed by this project.
+
+| Order | Time source |
+|---|---|
+| 1 | time.nplindia.org (NPL) |
+| 2 | samay1.nic.in, samay2.nic.in (NIC) |
+| 3 | in.pool.ntp.org |
+
+- The PC is synced before `live_window` starts and checked during the day. The source in use and the measured offset are logged.
+- Every record keeps both `event_time` (from the source) and `received_time` (our clock), stored in UTC and shown in India time. A source time is never overwritten.
+- Proposed limits (settings): offset over 0.2 s warns; over 0.5 s, or no successful sync, flags records `suspect`. To be tuned after real measurements.
+- A sudden jump of the PC clock is detected with a timer that never goes backwards, and is logged.
+- If NTP is blocked or all sources fail, collection continues, with a warning and `suspect` flags.

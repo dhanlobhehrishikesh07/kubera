@@ -15,7 +15,8 @@ Owner reviews this folder and opens Upstox, Fyers, Dhan. Then build step 1.
 
 ## Update (2026-12-27, review in progress)
 - Added: `live_window` setting (live only) and a market session tag on every record; one Kubera ID per instrument; automatic login with fallback levels and screen warnings.
-- Still to discuss with owner, one at a time: clock sync; "tick" may really be snapshots.
+- One project clock (NPL time over NTP).
+- The four review gaps are closed. Open: "tick" may really be snapshots (E004); timing table needs NSE circulars. Next: build step 1 after owner approval.
 
 ## Paste into a new session
 "Continue Kubera: https://github.com/dhanlobhehrishikesh07/kubera. Read RESEARCH/data_collection/HANDOFF.md and README.md first."
