@@ -30,3 +30,6 @@ Owner described the market as a black box: input effects, output effects, tradab
 
 ## 2026-12-27 · One strategy
 Owner decided: Black Box Flow (ST002) is the single strategy and way of thinking. Order flow imbalance (ST001) is now its first module.
+
+## 2026-12-27 · Data collection plan
+Added RESEARCH/data_collection/: context model, sources and fallbacks, storage, quality, build order, handoff. Plan only, awaiting owner review.

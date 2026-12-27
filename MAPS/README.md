@@ -38,3 +38,5 @@ flowchart TB
 - `ACTIVE_DOCS/` and `RESEARCH/` stay the source of truth; this board is a picture of them.
 
 Main figure: [Black box](BLACKBOX.md)
+
+Data collection plan: [RESEARCH/data_collection](../RESEARCH/data_collection/README.md)
