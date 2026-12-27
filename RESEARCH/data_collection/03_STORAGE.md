@@ -35,3 +35,16 @@ Old data keeps the timing that applied on its own date. An unconfirmed date give
 | 7 Dec 2026 | normal to 15:30, closing auction 15:30 to 15:40; F&O to 15:45 | normal to 15:30 |
 
 Source: broker and market websites, read on 27 Dec 2026. Timings before 3 Aug 2026 are still to be recorded.
+
+## Instrument IDs
+Each broker uses its own code for the same instrument, so we give every instrument one permanent Kubera ID.
+`instrument` in a record means this ID. The source's own code is kept in the raw file.
+
+| Kept in the mapping table | Rule |
+|---|---|
+| Kubera ID | never changed or reused |
+| Source and its code, with from and to dates | codes can change or be given to another contract |
+| Shares | matched by ISIN and exchange; a new ISIN or symbol is linked to the same Kubera ID after checking |
+| Futures and options | matched by exchange, underlying, expiry, strike and type |
+
+Each source's instrument list is saved to the raw vault every collection day. An unmatched or doubtful code is logged, never guessed.
