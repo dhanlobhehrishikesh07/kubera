@@ -1,0 +1,3 @@
+id,study,question,statement,prediction,refuted_if,status,confidence,evidence,experiments,updated
+H001,S001,RQ1,At least one of the two broker APIs gives 10+ years of NSE daily share history at no API fee,E002 or E003 returns daily candles starting 10 or more years ago for all sample shares that were listed then,Neither API returns 10 years for the sample shares,open,none,,,2026-12-27
+H002,S001,RQ2,Broker daily prices are not adjusted for splits and bonuses,E001 shows a price jump matching the split or bonus ratio on the ex-date,The broker series is continuous across a known split or bonus,open,none,,,2026-12-27

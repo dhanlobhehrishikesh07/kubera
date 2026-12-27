@@ -1,0 +1,3 @@
+id,study,stage,question,rule,requires,status,outcome,decision,impact
+G001,S001,0,Can broker daily prices be checked against the official exchange file?,"E001: at least 99 percent of sampled closes within 0.05 rupee of the official file, all differences listed",E001,pending,,,
+G002,S001,1,Which source do we use for daily NSE history?,Go with a broker API if it returns 10+ years with under 1 percent missing trading days on the sample; otherwise use exchange daily files,E002;E003,pending,,,

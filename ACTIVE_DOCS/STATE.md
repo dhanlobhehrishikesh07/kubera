@@ -1,8 +1,8 @@
 # Project state
 
 **Project:** Kubera
-**Last updated:** 2026-12-27 14:33
-**Version:** 2
+**Last updated:** 2026-12-27 14:50
+**Version:** 3
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none
@@ -10,25 +10,25 @@
 **Doc lag:** 1
 <!-- 3+ forces DOC mode; 6+ refuses coding unless `force`. -->
 **Audit due:** no
-**Research active:** none
+**Research active:** S001
 **Research priority:** normal
-**Research lag:** 0
+**Research lag:** 1
 **Awaiting owner:** none
 
 ## Goal
-Kubera: a stock market research project. Detailed design to be decided with the owner, step by step.
+Kubera: a stock market research project. See DESIGN.md.
 
 ## Current phase
-Setup done. Design not started.
+Phase 0: foundations and data (S001).
 
 ## Last completed work
-T001: project mapped (greenfield); template tool tests pass in sandbox (31).
+S001 planned (R-PLAN): design overview, resources, glossary, 2 hypotheses, 3 experiments.
 
 ## Unfolded session notes
 - SESSION_2026-12-27_1433_T001.md: project started, T001 done
 
 ## Next task
-PLAN: agree the goal and design with the owner (market, question, data, success measure).
+R-BUILD E001: script to check broker prices against the official exchange file.
 
 ## Known issues
 none.
