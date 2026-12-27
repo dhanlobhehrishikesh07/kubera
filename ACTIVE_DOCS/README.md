@@ -1,3 +1,3 @@
-# Readme
+# Kubera
 
-Project overview (2-3 lines).
+Stock market research project. Research only: not financial advice, and no real orders without a separate, explicit decision.

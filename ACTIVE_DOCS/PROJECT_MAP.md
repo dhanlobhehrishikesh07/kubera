@@ -1,3 +1,10 @@
 # Project map
 
-Filled by T001: entry points, folders, where each feature lives.
+Greenfield: `CODE/` is empty, so there are no entry points yet.
+
+| Folder | Use |
+|---|---|
+| `CODE/` | Product code |
+| `RESEARCH/` | Studies (market annex: `templates/domains/markets.md`) |
+| `DATA/` | Data register; raw files stay local |
+| `tools/` | Validator, packer, research helper |

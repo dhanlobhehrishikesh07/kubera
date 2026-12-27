@@ -1,13 +1,13 @@
 # Project state
 
-**Project:** (name)
-**Last updated:** YYYY-MM-DD HH:MM
-**Version:** 1
+**Project:** Kubera
+**Last updated:** 2026-12-27 14:33
+**Version:** 2
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none
-**Code at:** none
-**Doc lag:** 0
+**Code at:** T001
+**Doc lag:** 1
 <!-- 3+ forces DOC mode; 6+ refuses coding unless `force`. -->
 **Audit due:** no
 **Research active:** none
@@ -16,19 +16,19 @@
 **Awaiting owner:** none
 
 ## Goal
-(empty: give it with `goal: ...`)
+Kubera: a stock market research project. Detailed design to be decided with the owner, step by step.
 
 ## Current phase
-Setup.
+Setup done. Design not started.
 
 ## Last completed work
-none.
+T001: project mapped (greenfield); template tool tests pass in sandbox (31).
 
 ## Unfolded session notes
-none.
+- SESSION_2026-12-27_1433_T001.md: project started, T001 done
 
 ## Next task
-T001 (map the project).
+PLAN: agree the goal and design with the owner (market, question, data, success measure).
 
 ## Known issues
 none.
