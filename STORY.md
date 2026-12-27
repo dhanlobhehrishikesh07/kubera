@@ -1,0 +1,23 @@
+# Kubera: the story so far
+
+Newest entry at the bottom. Add entries; do not edit old ones. To correct one, add a line starting `Correction:`.
+Git history holds the exact file changes: `git log --stat`.
+
+## 2026-12-27 · Start (b096d82)
+Began from project template v3.0.0.
+
+## 2026-12-27 · Setup (0f0985d, v002)
+T001: project set up and baseline recorded. No product code yet.
+
+## 2026-12-27 · First study planned (6f2ee1e, v003)
+S001, foundations and data: can broker daily prices be trusted? Design overview written.
+
+## 2026-12-27 · Architecture confirmed (499fb01, v004)
+Three sections: build, backtest, live. Strategies are plug-ins.
+
+## 2026-12-27 · The order flow idea (v005)
+Owner's view: price comes from matching buyers and sellers, so study the trades and orders, not only LTP charts.
+Recorded as S002 with its limits, a map of market inputs and outputs, hypotheses H003 to H005 and experiments E004, E005.
+Nothing has been measured yet.
+
+Open: build E004 (what the live feed misses); fix E001's pass rule for adjusted prices before building it.
