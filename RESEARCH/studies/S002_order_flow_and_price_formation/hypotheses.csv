@@ -1,0 +1,4 @@
+id,study,question,statement,prediction,refuted_if,status,confidence,evidence,experiments,updated
+H003,S002,RQ1,Broker live feeds are snapshots that miss individual trades,Volume jumps between consecutive packets often exceed the reported last traded quantity,Volume change equals last traded quantity in nearly all packets,open,none,,,2026-12-27
+H004,S002,RQ2,Order book imbalance predicts the direction of the next short price change,Out of sample direction accuracy above the baseline at horizons of seconds,Accuracy not above baseline on unseen days,open,none,,,2026-12-27
+H005,S002,RQ3,Any short horizon edge from imbalance is larger than trading costs,Mean predicted move exceeds spread plus charges,Mean predicted move is at or below spread plus charges,open,none,,,2026-12-27

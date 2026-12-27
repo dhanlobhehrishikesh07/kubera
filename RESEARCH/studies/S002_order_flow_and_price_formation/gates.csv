@@ -1,0 +1,3 @@
+id,study,stage,question,rule,requires,status,outcome,decision,impact
+G003,S002,0,What does the live feed deliver?,E004: record hidden trade percentage for 3 shares,E004,pending,,,
+G004,S002,1,Is order book imbalance worth building into a strategy?,Go only if E005 passes both conditions on all 3 days,E005,pending,,,

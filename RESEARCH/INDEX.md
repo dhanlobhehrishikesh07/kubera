@@ -6,3 +6,4 @@ Line format: `- S### | slug | type | status | title`
 
 ## Studies
 - S001 | foundations_and_data | explore | planning | Foundations and data
+- S002 | order_flow_and_price_formation | explore | planning | Order flow and price formation
