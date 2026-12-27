@@ -31,7 +31,7 @@ S002 R-PLAN: order flow idea, input/output map, hypotheses.
 R-BUILD E001: script to check broker prices against the official exchange file.
 
 ## Known issues
-none.
+Data collection plan (RESEARCH/data_collection/) is under owner review; see its HANDOFF.md. It comes before the "Next task" line above.
 
 ## Resume point
 none.

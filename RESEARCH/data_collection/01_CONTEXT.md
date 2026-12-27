@@ -34,5 +34,11 @@ intervals: [tick, 1m, 1d]
 sources: [angel_one, nse_files]
 attributes: [O01, O04, O06, O07]
 mode: live   # or history
+live_window:   # live mode only; how long the collector stays on (India time)
+  start: "08:55"
+  stop: "16:05"
 ```
 A connector declares what it offers. An unsupported request fails with a clear message.
+
+`live_window` is used only by the Live section. Past data collection and backtest ignore it: they are chosen by date range.
+The default covers the share and F&O day. Change it for markets with other hours (for example commodity evenings).

@@ -33,3 +33,6 @@ Owner decided: Black Box Flow (ST002) is the single strategy and way of thinking
 
 ## 2026-12-27 · Data collection plan
 Added RESEARCH/data_collection/: context model, sources and fallbacks, storage, quality, build order, handoff. Plan only, awaiting owner review.
+
+## Data collection review, first changes
+Collector running time became a setting used only for live data. Every record now carries a market session tag, because exchange timings changed in 2026.
