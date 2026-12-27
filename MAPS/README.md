@@ -36,3 +36,5 @@ flowchart TB
 - When a step changes state, change its `:::plan`, `:::next` or `:::done`.
 - New work gets a new box. Git history keeps every earlier board.
 - `ACTIVE_DOCS/` and `RESEARCH/` stay the source of truth; this board is a picture of them.
+
+Main figure: [Black box](BLACKBOX.md)

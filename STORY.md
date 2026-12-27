@@ -24,3 +24,6 @@ Open: build E004 (what the live feed misses); fix E001's pass rule for adjusted 
 
 ## 2026-12-27 · Plan board
 Added MAPS/: plan board, mind map, data flow and strategy pages, drawn as Mermaid diagrams.
+
+## 2026-12-27 · Black Box Flow (ST002)
+Owner described the market as a black box: input effects, output effects, tradable model outputs. Added the figure and attribute IDs. Nothing tested.
