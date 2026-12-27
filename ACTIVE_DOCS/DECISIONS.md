@@ -14,3 +14,4 @@ One line each: `- D### | date | decision | why | alternatives rejected`
 - D010 | 2026-12-27 | One permanent Kubera ID per instrument, mapped to each source's codes | brokers use different codes and codes change | using a broker's code or the symbol
 - D011 | 2026-12-27 | Automatic login with five fallback levels and on-screen warnings a person can recognise | a silent stop loses live data for good | manual login only; log file only
 - D012 | 2026-12-27 | One project clock: Indian Standard Time from NPL over NTP, with NIC and India pool as backups | free, national reference; no costly time hardware | PC clock unchecked; paid time source
+- D013 | 2026-12-27 | Changes reach GitHub through a one-click update bundle (GITHUB_UPDATES.md) | owner does not need to type git commands | typing patch commands by hand

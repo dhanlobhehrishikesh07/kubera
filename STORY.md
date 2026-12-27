@@ -39,3 +39,6 @@ Collector running time became a setting used only for live data. Every record no
 
 ## Data collection plan reviewed (v006)
 Added: one ID per instrument, automatic login with fallbacks and warnings, one project clock from NPL time. Recorded D008 to D012. Still nothing built.
+
+## One-click GitHub updates
+First used to push the data collection review. Adopted as a guideline for all projects.

@@ -32,3 +32,4 @@ Open:
 - Phone alert: possible later, not decided.
 - E001 pass rule must allow adjusted prices (P001).
 Also a working rule: explain one issue at a time, in short plain words.
+Deliver changes as a one-click bundle (GITHUB_UPDATES.md); this replaces the `git am` steps above.
