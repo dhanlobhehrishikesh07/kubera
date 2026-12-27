@@ -1,8 +1,8 @@
 # Project state
 
 **Project:** Kubera
-**Last updated:** 2026-12-27 14:50
-**Version:** 3
+**Last updated:** 2026-12-27 15:03
+**Version:** 4
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none
@@ -22,7 +22,7 @@ Kubera: a stock market research project. See DESIGN.md.
 Phase 0: foundations and data (S001).
 
 ## Last completed work
-S001 planned (R-PLAN): design overview, resources, glossary, 2 hypotheses, 3 experiments.
+Architecture confirmed by owner and recorded in DESIGN.md (D004-D007).
 
 ## Unfolded session notes
 - SESSION_2026-12-27_1433_T001.md: project started, T001 done

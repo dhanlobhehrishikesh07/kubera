@@ -5,6 +5,30 @@ Kubera researches trading strategies for the Indian market (NSE and BSE), tests 
 
 Path: data -> build strategy -> tune -> one locked test -> paper trade -> small money -> scale up.
 
+## Architecture (confirmed by owner 2026-12-27)
+Three sections, built in order; each stands on the one below.
+1. Build: data and strategy plug-ins.
+2. Backtest: replay, score, compare, assign trust.
+3. Live: paper trade, then real money. Automation level and capital rules are decided when we get here.
+
+Plug and play: any strategy can be built, backtested and deployed on any asset and any time frame.
+
+### Plug-in contract (draft)
+Rules, ML models, signal processing, stochastic and financial maths models, LLM agents and combinations all follow it.
+- Input: only data available at time t. Declares data needs, time frame and settings.
+- Output: richer than buy / sell / hold. Draft fields: time t, valid until, time frame, asset, action type, how much (target position), price limits and exits, the strategy's own confidence, reason. New output types can be added.
+- Trust is separate from confidence: the system assigns it from results on unseen data, and it can change over time.
+- Time is a variable: strategies and combinations may depend on time of day, date or market period.
+
+### Combiner
+The first version uses fixed weights. The contract stays ready for market-state switching, ML and agent workflows.
+
+### Time frames
+The finest the data source supports, down to ticks. The engine processes events in time order, so bars are built from finer data.
+
+### Precision rules
+Filters use only past values. ML is trained on earlier periods and tested on later ones. LLM agents are judged mainly on data after their training cutoff.
+
 ## Requirements (what "done" means for the whole project, each measurable)
 Proposed; the owner confirms numbers before any test.
 - Pass rule per strategy is written before testing (benchmark, return after costs, maximum drawdown).

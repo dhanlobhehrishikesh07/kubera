@@ -43,3 +43,4 @@ Owner's PC; Angel One SmartAPI and Sharekhan API accounts. Versions to be record
 - Broker data may be unadjusted (Sharekhan states this about its API).
 - A sample of a few shares may not represent delisted or illiquid ones (survivorship).
 - API limits and coverage can change; record the date of every download.
+- Tick and minute data: availability, history depth and whether a live feed delivers every trade are not yet verified.
