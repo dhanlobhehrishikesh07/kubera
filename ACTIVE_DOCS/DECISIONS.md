@@ -9,3 +9,8 @@ One line each: `- D### | date | decision | why | alternatives rejected`
 - D005 | 2026-12-27 | One plug-in contract with rich output, size, time and trust | any method, asset and time frame can plug in | buy / sell / hold only
 - D006 | 2026-12-27 | First combiner uses fixed weights | proves the contract before complex workflows | dynamic or ML combiner first
 - D007 | 2026-12-27 | Engine supports events down to ticks | shortest time frame shapes the architecture | daily bars only
+- D008 | 2026-12-27 | Collector running time is the `live_window` setting, live data only (default 08:55 to 16:05 India time) | other markets have other hours; past data and backtest go by date | fixed hours in code
+- D009 | 2026-12-27 | Every record carries a market session tag from a dated timing table | exchange timings changed in 2026; unknown dates stay `unknown` | assuming one timing for all dates
+- D010 | 2026-12-27 | One permanent Kubera ID per instrument, mapped to each source's codes | brokers use different codes and codes change | using a broker's code or the symbol
+- D011 | 2026-12-27 | Automatic login with five fallback levels and on-screen warnings a person can recognise | a silent stop loses live data for good | manual login only; log file only
+- D012 | 2026-12-27 | One project clock: Indian Standard Time from NPL over NTP, with NIC and India pool as backups | free, national reference; no costly time hardware | PC clock unchecked; paid time source

@@ -20,3 +20,15 @@ Owner reviews this folder and opens Upstox, Fyers, Dhan. Then build step 1.
 
 ## Paste into a new session
 "Continue Kubera: https://github.com/dhanlobhehrishikesh07/kubera. Read RESEARCH/data_collection/HANDOFF.md and README.md first."
+
+## Latest state (2026-12-27, after review)
+Correction: "awaits owner review" under "Where we are" is out of date; the owner reviewed the plan and the changes are recorded as D008 to D012.
+Next: build step 1 (see 05_BUILD_ORDER.md), after the owner says go. Accounts are not needed for it.
+Open:
+- Timing table: confirm with NSE circulars; fill timings before 3 Aug 2026.
+- "tick" may be snapshots (E004). Raised with owner once, not discussed on its own.
+- Whether each broker allows unattended login.
+- Clock limits (0.2 s, 0.5 s) are proposals.
+- Phone alert: possible later, not decided.
+- E001 pass rule must allow adjusted prices (P001).
+Also a working rule: explain one issue at a time, in short plain words.

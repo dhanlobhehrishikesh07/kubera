@@ -2,12 +2,12 @@
 
 **Project:** Kubera
 **Last updated:** 2026-12-27 16:00
-**Version:** 5
+**Version:** 6
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none
 **Code at:** T001
-**Doc lag:** 1
+**Doc lag:** 2
 <!-- 3+ forces DOC mode; 6+ refuses coding unless `force`. -->
 **Audit due:** no
 **Research active:** S002
@@ -22,16 +22,17 @@ Kubera: a stock market research project. See DESIGN.md.
 Phase 0: foundations and data (S001).
 
 ## Last completed work
-S002 R-PLAN: order flow idea, input/output map, hypotheses.
+Data collection plan reviewed with owner (D008 to D012). Nothing built.
 
 ## Unfolded session notes
 - SESSION_2026-12-27_1433_T001.md: project started, T001 done
+- SESSION_2026-12-27_1900_PLAN.md: data collection review
 
 ## Next task
-R-BUILD E001: script to check broker prices against the official exchange file.
+Collector build step 1, after owner go-ahead (make its task card first). Research E001 and E004 are still to be built.
 
 ## Known issues
-Data collection plan (RESEARCH/data_collection/) is under owner review; see its HANDOFF.md. It comes before the "Next task" line above.
+P001 (PROBLEMS.md). Open points are listed in RESEARCH/data_collection/HANDOFF.md.
 
 ## Resume point
 none.

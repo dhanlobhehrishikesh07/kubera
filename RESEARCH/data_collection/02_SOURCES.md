@@ -36,3 +36,9 @@ Availability is not yet confirmed by any call from this project. Check each sour
 | Sources disagree | keep both; exchange file decides daily values | mismatch |
 
 Never fill with guesses. Never mix sources without a source tag.
+
+## Notes from the 2026-12-27 review
+- No new account is needed for build step 1 (made-up data). Angel One is used from step 2; Upstox and Fyers can wait until step 5.
+- Dhan data API: ₹499 plus taxes a month, seen on Dhan's support pages on 2026-12-27. Subscribe only when testing.
+- Other costs in the table above are still unconfirmed.
+- Keep running costs low: prefer free sources; no paid hardware or colocation.

@@ -11,3 +11,6 @@ DATA/raw/*
 !DATA/raw/.gitkeep
 *.zip
 .venv/
+DATA/clean/
+DATA/frozen/
+DATA/logs/

@@ -42,3 +42,5 @@ A connector declares what it offers. An unsupported request fails with a clear m
 
 `live_window` is used only by the Live section. Past data collection and backtest ignore it: they are chosen by date range.
 The default covers the share and F&O day. Change it for markets with other hours (for example commodity evenings).
+
+Open point: `tick` in the example means each packet the feed sends. A live feed may send snapshots and skip trades; E004 measures this. Until then, do not treat it as every trade.

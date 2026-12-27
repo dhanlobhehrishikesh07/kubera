@@ -45,7 +45,7 @@ This is not an exchange feed clock. Which server NSE and BSE use themselves is n
 
 | Order | Time source |
 |---|---|
-| 1 | time.nplindia.org (NPL) |
+| 1 | time.nplindia.org or time.nplindia.in (NPL) |
 | 2 | samay1.nic.in, samay2.nic.in (NIC) |
 | 3 | in.pool.ntp.org |
 

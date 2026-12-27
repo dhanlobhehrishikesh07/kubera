@@ -36,3 +36,6 @@ Added RESEARCH/data_collection/: context model, sources and fallbacks, storage, 
 
 ## Data collection review, first changes
 Collector running time became a setting used only for live data. Every record now carries a market session tag, because exchange timings changed in 2026.
+
+## Data collection plan reviewed (v006)
+Added: one ID per instrument, automatic login with fallbacks and warnings, one project clock from NPL time. Recorded D008 to D012. Still nothing built.

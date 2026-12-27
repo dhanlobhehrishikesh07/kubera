@@ -52,3 +52,9 @@ The same strategy code runs in backtest, paper and live; only the data source an
 | Overfitting | Result vanishes with small setting changes or on holdout | Reject the strategy |
 | Real fills differ from paper | Slippage in the small-money stage | Update cost model; do not scale |
 | Runaway live system | Loss or order limit reached | Daily loss limit, position limit, kill switch |
+
+## Data collection (planned, not built; added 2026-12-27)
+Feeds the Build, Backtest and Live sections. Plan: `RESEARCH/data_collection/`. Decisions: D008 to D012.
+- Raw data is kept as received; clean data is rebuilt from it.
+- Every record has a Kubera instrument ID, a market session tag, source time and our received time.
+- No silent errors: fallbacks, flags, logs and visible warnings.

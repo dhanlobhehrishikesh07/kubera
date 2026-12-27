@@ -6,3 +6,4 @@
 | 2026-12-27 | S001 R-PLAN | done | | |
 | 2026-12-27 | design: architecture | done | | |
 | 2026-12-27 | S002 R-PLAN | done | | |
+| 2026-12-27 | data collection plan review | done | | |

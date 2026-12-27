@@ -23,6 +23,8 @@ flowchart TB
   end
   T001 --> E001
   T001 --> E004
+  DC["Data collection plan reviewed"]:::done --> DC1["Collector step 1: frame on made-up data"]:::next
+  DC1 --> P1
   G2 --> P1["Phase 1: data pipeline and backtester"]:::plan
   P1 --> P2["Phase 2: build, tune, locked test, walk-forward"]:::plan
   G4 -- go --> P2
