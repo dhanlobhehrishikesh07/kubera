@@ -33,3 +33,6 @@ Open:
 - E001 pass rule must allow adjusted prices (P001).
 Also a working rule: explain one issue at a time, in short plain words.
 Deliver changes as a one-click bundle (GITHUB_UPDATES.md); this replaces the `git am` steps above.
+
+## Front page and check (2026-12-27)
+Done: D014 and D015. When status changes, update the status line and table in README.md.

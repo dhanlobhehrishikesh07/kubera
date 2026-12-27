@@ -42,3 +42,6 @@ Added: one ID per instrument, automatic login with fallbacks and warnings, one p
 
 ## One-click GitHub updates
 First used to push the data collection review. Adopted as a guideline for all projects.
+
+## Front page and automatic check
+The README now speaks to three readers: the owner, engineers and everyone else. GitHub now checks every upload.

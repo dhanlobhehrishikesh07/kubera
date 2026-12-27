@@ -2,12 +2,12 @@
 
 **Project:** Kubera
 **Last updated:** 2026-12-27 16:00
-**Version:** 6
+**Version:** 7
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none
 **Code at:** T001
-**Doc lag:** 2
+**Doc lag:** 0
 <!-- 3+ forces DOC mode; 6+ refuses coding unless `force`. -->
 **Audit due:** no
 **Research active:** S002
@@ -22,11 +22,10 @@ Kubera: a stock market research project. See DESIGN.md.
 Phase 0: foundations and data (S001).
 
 ## Last completed work
-Data collection plan reviewed with owner (D008 to D012). Nothing built.
+Front page in three sections and automatic check (D014, D015). No product code.
 
 ## Unfolded session notes
-- SESSION_2026-12-27_1433_T001.md: project started, T001 done
-- SESSION_2026-12-27_1900_PLAN.md: data collection review
+none.
 
 ## Next task
 Collector build step 1, after owner go-ahead (make its task card first). Research E001 and E004 are still to be built.
