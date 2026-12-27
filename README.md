@@ -16,3 +16,5 @@ A session-based workflow for building software and running research with an AI a
 From v2.0.0 / v046: automatic modes, task cards and waves, validator, packer, research track.
 From the v095 plan folder: problem register, "done when" and owner checks, test baseline, early handoff notes, separate real-machine proof.
 New in 3.0.0: verification register and check, REVIEW mode, prompt library, data register, markets annex, safer packing, CI.
+
+**Visual plan board:** [MAPS/](MAPS/README.md)

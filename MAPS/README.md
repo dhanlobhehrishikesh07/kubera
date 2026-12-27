@@ -1,0 +1,38 @@
+# Kubera plan board
+
+Colours: green = done, yellow = next, grey = planned, not started.
+Pages: [Mind map](MINDMAP.md) · [Data flow](DATA_FLOW.md) · [Strategies](strategies/README.md)
+
+```mermaid
+flowchart TB
+  subgraph P0["Phase 0: foundations and data"]
+    T001["T001 project setup"]:::done
+    E001["E001 check broker prices"]:::next
+    E002["E002 Angel One history"]:::plan
+    E003["E003 Sharekhan history"]:::plan
+    G1{"G001 data trusted?"}:::plan
+    G2{"G002 which source?"}:::plan
+    E001 --> G1 --> E002 & E003 --> G2
+  end
+  subgraph OF["Order flow research S002"]
+    E004["E004 what the live feed misses"]:::next
+    G3{"G003 feed understood?"}:::plan
+    E005["E005 imbalance vs next price"]:::plan
+    G4{"G004 build a strategy?"}:::plan
+    E004 --> G3 --> E005 --> G4
+  end
+  T001 --> E001
+  T001 --> E004
+  G2 --> P1["Phase 1: data pipeline and backtester"]:::plan
+  P1 --> P2["Phase 2: build, tune, locked test, walk-forward"]:::plan
+  G4 -- go --> P2
+  P2 --> P3["Phase 3: paper trading"]:::plan --> P4["Phase 4: small money, then scale"]:::plan
+  classDef done fill:#1a7f37,color:#fff
+  classDef next fill:#bf8700,color:#fff
+  classDef plan fill:#57606a,color:#fff
+```
+
+## How to keep it current
+- When a step changes state, change its `:::plan`, `:::next` or `:::done`.
+- New work gets a new box. Git history keeps every earlier board.
+- `ACTIVE_DOCS/` and `RESEARCH/` stay the source of truth; this board is a picture of them.

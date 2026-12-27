@@ -21,3 +21,6 @@ Recorded as S002 with its limits, a map of market inputs and outputs, hypotheses
 Nothing has been measured yet.
 
 Open: build E004 (what the live feed misses); fix E001's pass rule for adjusted prices before building it.
+
+## 2026-12-27 · Plan board
+Added MAPS/: plan board, mind map, data flow and strategy pages, drawn as Mermaid diagrams.
