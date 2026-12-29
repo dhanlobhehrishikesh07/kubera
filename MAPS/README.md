@@ -30,6 +30,7 @@ flowchart TB
   P1 --> P2["Phase 2: build, tune, locked test, walk-forward"]:::plan
   G4 -- go --> P2
   P2 --> P3["Phase 3: paper trading"]:::plan --> P4["Phase 4: small money, then scale"]:::plan
+  IDEA["Idea: multi-valve twin (parked)"]:::plan
   classDef done fill:#1a7f37,color:#fff
   classDef next fill:#bf8700,color:#fff
   classDef plan fill:#57606a,color:#fff
@@ -43,3 +44,5 @@ flowchart TB
 Main figure: [Black box](BLACKBOX.md)
 
 Data collection plan: [RESEARCH/data_collection](../RESEARCH/data_collection/README.md)
+
+Parked idea: [multi-valve market twin](strategies/ideas/IDEA_multivalve_twin.md)

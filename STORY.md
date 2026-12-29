@@ -45,3 +45,6 @@ First used to push the data collection review. Adopted as a guideline for all pr
 
 ## Front page and automatic check
 The README now speaks to three readers: the owner, engineers and everyone else. GitHub now checks every upload.
+
+## 2026-12-30 · Multi-valve market twin, idea parked (v008)
+Owner's intuition: model the market's black box as a digital twin with adaptive valves borrowed from MPSAS. Saved in the owner's own words in [the idea page](MAPS/strategies/ideas/IDEA_multivalve_twin.md). Nothing built or tested.

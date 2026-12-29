@@ -66,3 +66,5 @@ Rule: a model may use only what was already published at the moment it decides.
 
 Feelings are a memory aid, not measurements. One number can come from many motives.
 Sources not marked as tested: none has been called by this project yet. The demo collector will confirm each.
+
+Parked idea for the middle box: [multi-valve market twin](strategies/ideas/IDEA_multivalve_twin.md).

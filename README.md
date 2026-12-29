@@ -132,3 +132,5 @@ Kubera is the keeper of wealth in Indian tradition.
 
 Research only. No passwords, account details or market data are stored in this public repository.
 How work sessions run: [HOW_TO_USE.md](HOW_TO_USE.md).
+
+Parked idea: [multi-valve market twin](MAPS/strategies/ideas/IDEA_multivalve_twin.md).

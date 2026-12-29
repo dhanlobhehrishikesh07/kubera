@@ -36,3 +36,6 @@ Deliver changes as a one-click bundle (GITHUB_UPDATES.md); this replaces the `gi
 
 ## Front page and check (2026-12-27)
 Done: D014 and D015. When status changes, update the status line and table in README.md.
+
+## Parked idea (2026-12-30)
+[Multi-valve market twin](../../MAPS/strategies/ideas/IDEA_multivalve_twin.md). Resume after the MPSAS audit and wiring. The next build step is unchanged.

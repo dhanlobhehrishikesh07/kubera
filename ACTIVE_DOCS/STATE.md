@@ -1,8 +1,8 @@
 # Project state
 
 **Project:** Kubera
-**Last updated:** 2026-12-27 16:00
-**Version:** 7
+**Last updated:** 2026-12-30 12:00
+**Version:** 8
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none

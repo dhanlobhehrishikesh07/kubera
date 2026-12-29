@@ -28,3 +28,6 @@ flowchart LR
   D -- fails --> A
   D -- passes --> E["Paper trade"] --> F["Small money"] --> G["Scale up"]
 ```
+
+## Parked idea
+[Multi-valve market twin](ideas/IDEA_multivalve_twin.md): a candidate model for the middle of the box.
