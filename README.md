@@ -24,7 +24,7 @@ A research project on the Indian stock market (NSE and BSE). Ideas are tested ho
 | Experiments E001 to E005 | planned, not built |
 
 ### Open points
-- Confirm exchange timings with NSE circulars, including those before 3 August 2026.
+- Exchange timings: [most are proved](RESEARCH/data_collection/evidence/EXCHANGE_TIMINGS.md); older gaps are still unknown.
 - The live feed may skip trades (experiment E004 will measure this).
 - Whether each broker allows automatic login.
 

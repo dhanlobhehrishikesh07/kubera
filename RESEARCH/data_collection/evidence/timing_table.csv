@@ -1,0 +1,15 @@
+from,to,exchange,applies_to,session,start,end,status,source
+unknown,2026-09-06,NSE,cash,pre-open order entry,09:00,09:08,confirmed_end_date_only,N1
+2026-09-07,,NSE,cash,pre-open market and limit orders,09:00,09:05,confirmed,S1;N1;N2
+2026-09-07,,NSE,cash,pre-open limit orders only (random close 09:08-09:10),09:05,09:10,confirmed,S1;N1;N2
+2026-09-07,,NSE,cash,pre-open matching,09:10,09:12,confirmed,S1;N1;N2
+2026-09-07,,NSE,cash,buffer,09:12,09:15,confirmed,S1;N1;N2
+2026-09-07,,NSE,cash,continuous trading starts,09:15,,confirmed,S1;N1
+2026-08-03,2026-12-06,all,cash auction stocks,continuous trading ends,,15:15,confirmed,S1
+2026-08-03,2026-12-06,all,cash auction stocks,closing auction (order entry random close 15:28-15:30),15:15,15:35,confirmed,S1
+2026-08-03,2026-12-06,all,cash,post close,15:50,16:00,confirmed,S1
+2026-08-03,2026-12-06,all,equity derivatives,trading ends,,15:40,confirmed,S1
+2026-12-07,,all,cash,continuous trading ends,,15:30,confirmed,S2;N3;B1
+2026-12-07,,all,cash auction stocks,closing auction order entry (random close 15:38-15:40),15:31,15:40,confirmed,S2;N3;B1
+2026-12-07,,all,cash,post close,15:50,16:00,confirmed,S2;N3;B1
+2026-12-07,,all,equity derivatives,trading ends (expiring index contracts 15:30 on expiry day),,15:45,confirmed,S2

@@ -51,3 +51,6 @@ Owner's intuition: model the market's black box as a digital twin with adaptive 
 
 ## 2026-12-30 · Price check rule fixed (v009)
 E001's rule now allows for splits and bonuses, tested on made-up prices only. The plan's old review note was corrected. No experiment has run.
+
+## 2026-12-30 · Exchange timings with evidence (v010)
+Found timing changes on 3 August, 7 September and 7 December 2026. [Evidence and table](RESEARCH/data_collection/evidence/EXCHANGE_TIMINGS.md). Older gaps stay unknown.
