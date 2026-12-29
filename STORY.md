@@ -48,3 +48,6 @@ The README now speaks to three readers: the owner, engineers and everyone else. 
 
 ## 2026-12-30 · Multi-valve market twin, idea parked (v008)
 Owner's intuition: model the market's black box as a digital twin with adaptive valves borrowed from MPSAS. Saved in the owner's own words in [the idea page](MAPS/strategies/ideas/IDEA_multivalve_twin.md). Nothing built or tested.
+
+## 2026-12-30 · Price check rule fixed (v009)
+E001's rule now allows for splits and bonuses, tested on made-up prices only. The plan's old review note was corrected. No experiment has run.

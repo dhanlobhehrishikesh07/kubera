@@ -27,7 +27,6 @@ A research project on the Indian stock market (NSE and BSE). Ideas are tested ho
 - Confirm exchange timings with NSE circulars, including those before 3 August 2026.
 - The live feed may skip trades (experiment E004 will measure this).
 - Whether each broker allows automatic login.
-- [P001](ACTIVE_DOCS/PROBLEMS.md): fix the price check rule for split and bonus adjustments before building it.
 
 ### Start a new assistant session
 Paste:

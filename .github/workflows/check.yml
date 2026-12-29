@@ -10,4 +10,5 @@ jobs:
       - run: python tools/validate.py .
       - run: python tools/test_template_tools.py
       - run: python tools/test_research_tools.py
+      - run: python RESEARCH/studies/S001_foundations_and_data/scripts/test_price_rule.py
       - run: python tools/check_repo.py

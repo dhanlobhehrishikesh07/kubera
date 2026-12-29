@@ -2,7 +2,7 @@
 
 **Project:** Kubera
 **Last updated:** 2026-12-30 12:00
-**Version:** 8
+**Version:** 9
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none
@@ -31,7 +31,7 @@ none.
 Collector build step 1, after owner go-ahead (make its task card first). Research E001 and E004 are still to be built.
 
 ## Known issues
-P001 (PROBLEMS.md). Open points are listed in RESEARCH/data_collection/HANDOFF.md.
+P001 is fixed. Open points are listed in RESEARCH/data_collection/HANDOFF.md.
 
 ## Resume point
 none.

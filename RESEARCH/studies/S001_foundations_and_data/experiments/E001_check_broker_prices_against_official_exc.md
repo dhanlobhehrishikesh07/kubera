@@ -12,6 +12,7 @@ Script: RESEARCH/studies/S001_foundations_and_data/scripts/e001_check_broker_pri
 Outputs: results/E001_<run>.zip
 Pass rule: At least 99 percent of sampled closes within 0.05 rupee of the official file, with no unexplained difference
 Fail rule: Below 99 percent, or an unexplained difference
+Correction: 2026-12-30, before any run (P001). A close matches if it is within 0.05 rupee of the official close, either unchanged or rescaled by the official split and bonus factors. One series must follow one of the two throughout. At least 99 percent must match, and every other difference needs a reason from an official source. This also applies to gate G001. Rule and tests: ../scripts/price_rule.py, ../scripts/test_price_rule.py
 Changed: Share (one with a known split or bonus, two without)
 Held fixed: Date range, daily interval, broker
 Controls: Official exchange daily file for the same dates

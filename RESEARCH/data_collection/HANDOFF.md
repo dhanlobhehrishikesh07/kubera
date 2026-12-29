@@ -39,3 +39,5 @@ Done: D014 and D015. When status changes, update the status line and table in RE
 
 ## Parked idea (2026-12-30)
 [Multi-valve market twin](../../MAPS/strategies/ideas/IDEA_multivalve_twin.md). Resume after the MPSAS audit and wiring. The next build step is unchanged.
+
+Update (2026-12-30): P001 is fixed. E001 itself is still to be built and run.
