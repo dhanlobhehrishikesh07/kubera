@@ -2,7 +2,7 @@
 
 **Project:** Kubera
 **Last updated:** 2026-12-30 12:00
-**Version:** 10
+**Version:** 11
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none

@@ -32,3 +32,4 @@ From 2027-02-08, unfilled iceberg orders move into the auction differently (S2, 
 - Derivatives pre-open and open times, and derivatives close before 2026-08-03.
 - BSE's own pre-open notice.
 - Holidays and special sessions.
+- NSE 15:30 to 15:31 and 15:40 to 15:50 (no rows in the table yet).

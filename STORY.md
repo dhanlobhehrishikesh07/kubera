@@ -54,3 +54,6 @@ E001's rule now allows for splits and bonuses, tested on made-up prices only. Th
 
 ## 2026-12-30 · Exchange timings with evidence (v010)
 Found timing changes on 3 August, 7 September and 7 December 2026. [Evidence and table](RESEARCH/data_collection/evidence/EXCHANGE_TIMINGS.md). Older gaps stay unknown.
+
+## 2026-12-30 · Market session tag built (v011)
+First small part of collector step 1: CODE/collector/session_tag.py, with tests. Unproved times answer unknown; the owner chose to fill them later. Step 1 is still open.

@@ -43,3 +43,5 @@ Done: D014 and D015. When status changes, update the status line and table in RE
 Update (2026-12-30): P001 is fixed. E001 itself is still to be built and run.
 
 Update (2026-12-30): [exchange timings evidence](evidence/EXCHANGE_TIMINGS.md) added. Use it for the timing table; older gaps stay unknown.
+
+Update (2026-12-30): step 1 has started. Done: market session tag (CODE/collector/session_tag.py). Left: connector contract, settings, instrument IDs, fallback levels and warnings, clock check, raw vault, logging. Open for later: unknown times listed in evidence/EXCHANGE_TIMINGS.md, holidays, F&O tags.
