@@ -63,3 +63,6 @@ The owner's earlier Airplane Fatigue Model (code and data lost) was written down
 
 ## 2026-12-31 · Trend fatigue becomes study S003 (v013)
 Old claims filed as evidence V001. [Study](RESEARCH/studies/S003_trend_fatigue/STUDY.md), specification and plan written. An illustration on made-up prices showed how a future-seeing filter can fake accuracy. Nothing measured on market data.
+
+## 2026-12-31 · Old trend fatigue files stored (v014)
+The original slides, presentation and pictures were added unchanged to [S003 originals](RESEARCH/studies/S003_trend_fatigue/originals/README.md).

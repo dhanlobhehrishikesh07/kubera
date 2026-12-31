@@ -51,3 +51,6 @@ To be recorded when code exists: library versions, data source, download date. C
 - Many variants tried: the best one can look good by luck. Log every trial.
 - One class being common can make overall accuracy look high.
 - The old code is lost, so a rebuild is a new model, not a reproduction.
+
+## Original material
+[Slides, presentation and pictures](originals/README.md), kept unchanged.

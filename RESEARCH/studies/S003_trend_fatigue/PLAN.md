@@ -32,3 +32,5 @@ Status: written 2026-12-31. Structure is in place; pass numbers and open choices
 
 ## Open choices
 Candle size; stall and trend definitions; which 11 indicators; start now or after collector step 1; coursework or portfolio (`Depth: deep`).
+
+Original files: [originals](originals/README.md), never edited.

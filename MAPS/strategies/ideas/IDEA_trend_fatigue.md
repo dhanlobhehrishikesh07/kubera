@@ -82,3 +82,5 @@ Pass rules are written before any result is seen.
 - Stall definition. Proposal: in an uptrend, price falls by a set multiple of its normal movement within N candles; mirror for downtrends.
 - Start steps 0 to 2 alongside the collector, or wait?
 - Coursework or portfolio (study marked `deep`)?
+
+Correction: 2026-12-31, the original files are now stored in [originals](../../../RESEARCH/studies/S003_trend_fatigue/originals/README.md).

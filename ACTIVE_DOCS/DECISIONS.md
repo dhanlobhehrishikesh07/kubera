@@ -20,3 +20,4 @@ One line each: `- D### | date | decision | why | alternatives rejected`
 - D016 | 2026-12-30 | The multi-valve market twin is saved as a parked idea under ST002, with one home page | keep the intuition without delaying the collector | starting a study now; copies in several pages
 - D017 | 2026-12-31 | The earlier trend fatigue work is saved as a parked idea under ST002 | keep the seed and process; redo it properly later | starting a study now; treating old accuracy as a finding
 - D018 | 2026-12-31 | Trend fatigue becomes study S003, planned Module 2 of ST002 | owner asked for it to be maintained and wired in fully | leaving it only as a parked idea (D017)
+- D019 | 2026-12-31 | The original trend fatigue files are stored in the public repository | owner states they are his and wants them online before deleting local copies | text summary only; private storage
