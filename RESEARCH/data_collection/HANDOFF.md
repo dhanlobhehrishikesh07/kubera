@@ -45,3 +45,6 @@ Update (2026-12-30): P001 is fixed. E001 itself is still to be built and run.
 Update (2026-12-30): [exchange timings evidence](evidence/EXCHANGE_TIMINGS.md) added. Use it for the timing table; older gaps stay unknown.
 
 Update (2026-12-30): step 1 has started. Done: market session tag (CODE/collector/session_tag.py). Left: connector contract, settings, instrument IDs, fallback levels and warnings, clock check, raw vault, logging. Open for later: unknown times listed in evidence/EXCHANGE_TIMINGS.md, holidays, F&O tags.
+
+## Parked idea (2026-12-31)
+[Trend fatigue](../../MAPS/strategies/ideas/IDEA_trend_fatigue.md). Redo plan proposed, not approved. The next build step is unchanged.

@@ -18,3 +18,4 @@ One line each: `- D### | date | decision | why | alternatives rejected`
 - D014 | 2026-12-27 | README has three sections: owner; engineers, recruiters and faculty; everyone | each reader finds what they need | one mixed page; template text
 - D015 | 2026-12-27 | Automatic check on every upload: records, tool tests, file links, secret and data files | free on a public repo; warns early | checking by hand only
 - D016 | 2026-12-30 | The multi-valve market twin is saved as a parked idea under ST002, with one home page | keep the intuition without delaying the collector | starting a study now; copies in several pages
+- D017 | 2026-12-31 | The earlier trend fatigue work is saved as a parked idea under ST002 | keep the seed and process; redo it properly later | starting a study now; treating old accuracy as a finding

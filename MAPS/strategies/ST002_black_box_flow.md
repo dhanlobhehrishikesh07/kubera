@@ -31,3 +31,6 @@ flowchart LR
 
 ## Parked idea
 [Multi-valve market twin](ideas/IDEA_multivalve_twin.md): a candidate model for the middle of the box.
+
+## Parked idea: trend fatigue
+[Airplane Fatigue Model](ideas/IDEA_trend_fatigue.md): the owner's earlier work on warning of trend reversals. A candidate second module; to be redone.

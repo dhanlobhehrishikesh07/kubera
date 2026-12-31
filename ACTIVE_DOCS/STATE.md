@@ -1,8 +1,8 @@
 # Project state
 
 **Project:** Kubera
-**Last updated:** 2026-12-30 12:00
-**Version:** 11
+**Last updated:** 2026-12-31 17:35
+**Version:** 12
 **Status:** READY
 <!-- READY | IN PROGRESS | INTERRUPTED -->
 **Docs current through:** none
@@ -22,7 +22,7 @@ Kubera: a stock market research project. See DESIGN.md.
 Phase 0: foundations and data (S001).
 
 ## Last completed work
-Front page in three sections and automatic check (D014, D015). No product code.
+Saved the earlier trend fatigue work as a parked idea (D017).
 
 ## Unfolded session notes
 none.

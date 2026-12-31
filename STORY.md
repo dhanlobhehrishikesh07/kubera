@@ -57,3 +57,6 @@ Found timing changes on 3 August, 7 September and 7 December 2026. [Evidence and
 
 ## 2026-12-30 · Market session tag built (v011)
 First small part of collector step 1: CODE/collector/session_tag.py, with tests. Unproved times answer unknown; the owner chose to fill them later. Step 1 is still open.
+
+## 2026-12-31 · Old trend fatigue work saved (v012)
+The owner's earlier Airplane Fatigue Model (code and data lost) was written down from its old slides in [the idea page](MAPS/strategies/ideas/IDEA_trend_fatigue.md). Old accuracy figures are unverified. Nothing built or tested.
