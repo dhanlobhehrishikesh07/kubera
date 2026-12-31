@@ -9,3 +9,4 @@
 | 2026-12-27 | data collection plan review | done | | |
 | 2026-12-27 | front page and automatic check | done | | |
 | 2026-12-31 | save trend fatigue idea | done | | |
+| 2026-12-31 | S003 R-IMPORT and R-PLAN | done | | |

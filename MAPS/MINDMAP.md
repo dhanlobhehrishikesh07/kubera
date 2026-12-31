@@ -28,6 +28,8 @@ mindmap
       Features
     Strategies
       Black Box Flow ST002, idea
+        Order flow S002
+        Trend fatigue S003
       Plug-in contract
       Fixed weight combiner
     Testing

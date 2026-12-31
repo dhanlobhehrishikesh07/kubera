@@ -68,3 +68,5 @@ Feelings are a memory aid, not measurements. One number can come from many motiv
 Sources not marked as tested: none has been called by this project yet. The demo collector will confirm each.
 
 Parked idea for the middle box: [multi-valve market twin](strategies/ideas/IDEA_multivalve_twin.md).
+
+Module 2, trend fatigue, mainly uses O02 and O04: [study S003](../RESEARCH/studies/S003_trend_fatigue/STUDY.md). Which outputs it needs is not fixed until the indicators are chosen.

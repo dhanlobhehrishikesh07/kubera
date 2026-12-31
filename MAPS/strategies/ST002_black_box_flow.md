@@ -32,5 +32,12 @@ flowchart LR
 ## Parked idea
 [Multi-valve market twin](ideas/IDEA_multivalve_twin.md): a candidate model for the middle of the box.
 
-## Parked idea: trend fatigue
-[Airplane Fatigue Model](ideas/IDEA_trend_fatigue.md): the owner's earlier work on warning of trend reversals. A candidate second module; to be redone.
+## Module 2: trend fatigue (planned, study S003)
+Warns that a trend is weakening. Old claims are unverified; nothing is built. [Study](../../RESEARCH/studies/S003_trend_fatigue/STUDY.md), [spec](../../RESEARCH/studies/S003_trend_fatigue/SPEC.md), [plan](../../RESEARCH/studies/S003_trend_fatigue/PLAN.md).
+
+```mermaid
+flowchart LR
+  C["Closed candles"] --> I["Indicators and past-only derivatives"] --> S{"Stall warning?"}
+  S -- yes --> W["Warn or no trade"]
+  S -- no --> N["Do nothing"]
+```

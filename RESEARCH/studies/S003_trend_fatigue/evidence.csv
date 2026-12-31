@@ -1,0 +1,2 @@
+id,study,experiment,run,date,pack,pack_sha256,digest_dir,raw_listed,analyzed,notes
+V001,S003,E006,old-simulation,2026-12-31,legacy-import,9e4d0e6c74084e99c777e15b8e8b6a23d42e568eece762a0daaffca13b072fbf,RESEARCH/studies/S003_trend_fatigue/evidence/digests/V001,,yes,legacy import: transcribed from old slides; code and data lost

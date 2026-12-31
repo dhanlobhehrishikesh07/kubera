@@ -1,0 +1,5 @@
+id,study,stage,question,rule,requires,status,outcome,decision,impact
+G005,S003,0,Can our feature code be trusted?,"E007: zero past values change when future candles are changed, and past-only accuracy on random prices is within 3 points of the majority baseline",E007,pending,,,
+G006,S003,1,Is there enough 15 minute history?,"Proposed: enough days for separate train, validation and locked test periods; numbers fixed before the run",,pending,,,
+G007,S003,2,Does the past-only model beat simple baselines?,Proposed: beats each baseline on stall precision and recall on 3 separate unseen periods; margins fixed before the run,,pending,,,
+G008,S003,3,Does it pay after costs?,"Proposed: positive after all costs on the locked test, used once",,pending,,,

@@ -1,0 +1,5 @@
+id,study,question,statement,prediction,refuted_if,status,confidence,evidence,experiments,updated
+H006,S003,RQ2,A filter that looks at both sides of a candle creates accuracy that is not real,On made-up random prices a centred derivative scores far above 50 percent and a past-only one stays near 50 percent,Both score near 50 percent,open,none,,E007,2026-12-31
+H007,S003,RQ1,Past-only fatigue features warn of trend reversals better than simple baselines,On unseen days stall precision and recall beat every baseline,No better than the best baseline,open,none,V001,E006,2026-12-31
+H008,S003,RQ1,Rival: derivatives above the second add nothing on unseen data,Removing D3 and higher does not lower unseen results,Adding them raises unseen results by more than the pass margin,open,none,,,2026-12-31
+H009,S003,RQ3,Acting on stall warnings pays after all costs,Positive average result per warning after costs on unseen days,Zero or negative after costs,open,none,,,2026-12-31

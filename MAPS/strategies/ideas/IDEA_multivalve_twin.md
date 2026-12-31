@@ -89,3 +89,5 @@ The collector work does not wait for this idea.
 [MPSAS](https://github.com/dhanlobhehrishikesh07/MPSAS): [developer reference (partly old)](https://github.com/dhanlobhehrishikesh07/MPSAS/blob/main/docs/current/multigate-adaptive-throttling-developer-reference.md),
 [gate.py](https://github.com/dhanlobhehrishikesh07/MPSAS/blob/main/sync_engine/gate.py).
 First measurements it can use: [S002](../../../RESEARCH/studies/S002_order_flow_and_price_formation/STUDY.md).
+
+Correction: 2026-12-31, S003 is now trend fatigue. The twin study will take the next free number.

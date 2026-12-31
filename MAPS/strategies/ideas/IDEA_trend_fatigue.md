@@ -3,6 +3,8 @@
 **Status: PARKED** (saved 2026-12-31). Owner's earlier work, to be redone step by step.
 Belongs to: [ST002 Black Box Flow](../ST002_black_box_flow.md). A candidate second module.
 
+Update (2026-12-31): now studied as [S003](../../../RESEARCH/studies/S003_trend_fatigue/STUDY.md). The status above and section 9 are history; the study is the current plan.
+
 ## 1. Where this comes from
 The owner built it earlier, solo, in first year. The code and data are lost. This page was written from the old presentation
 (2 slides of PDF) and pitch deck (2 slides). Nothing here was re-run or checked. The original files and their pictures are not stored here.

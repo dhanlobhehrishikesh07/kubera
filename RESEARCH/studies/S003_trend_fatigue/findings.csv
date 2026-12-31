@@ -1,0 +1,2 @@
+id,finding,evidence,confidence,status,next_action,study,hypotheses,runs
+F-01,"Legacy claim, not reproduced: 98.93 percent directional, 97.69 percent sideways and 69.87 percent stall accuracy. Code and data are lost and a future leak cannot be ruled out.",V001,low,open,"Run the E007 leak test, then rebuild",S003,H007,1

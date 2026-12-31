@@ -48,3 +48,6 @@ Update (2026-12-30): step 1 has started. Done: market session tag (CODE/collecto
 
 ## Parked idea (2026-12-31)
 [Trend fatigue](../../MAPS/strategies/ideas/IDEA_trend_fatigue.md). Redo plan proposed, not approved. The next build step is unchanged.
+
+## Trend fatigue (2026-12-31)
+Correction: no longer only parked. It is study [S003](../studies/S003_trend_fatigue/PLAN.md), planning. Definitions await the owner. The next collector step is unchanged.

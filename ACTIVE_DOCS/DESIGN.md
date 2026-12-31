@@ -58,3 +58,6 @@ Feeds the Build, Backtest and Live sections. Plan: `RESEARCH/data_collection/`. 
 - Raw data is kept as received; clean data is rebuilt from it.
 - Every record has a Kubera instrument ID, a market session tag, source time and our received time.
 - No silent errors: fallbacks, flags, logs and visible warnings.
+
+## Planned modules of Black Box Flow (added 2026-12-31)
+Order flow imbalance (S002) and trend fatigue (S003). Each becomes a plug-in only after its gates pass.

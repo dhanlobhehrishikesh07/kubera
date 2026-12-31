@@ -22,6 +22,7 @@ A research project on the Indian stock market (NSE and BSE). Ideas are tested ho
 | Data collection plan | reviewed |
 | Collector build step 1 (frame, made-up data, no broker account) | next, waits for your go |
 | Experiments E001 to E005 | planned, not built |
+| Trend fatigue (S003), added 31 December 2026 | [plan](RESEARCH/studies/S003_trend_fatigue/PLAN.md) written; definitions need your approval |
 
 ### Open points
 - Exchange timings: [most are proved](RESEARCH/data_collection/evidence/EXCHANGE_TIMINGS.md); older gaps are still unknown.
@@ -86,6 +87,7 @@ All choices with rejected alternatives: [decision log](ACTIVE_DOCS/DECISIONS.md)
 | Project workflow tools (`tools/`) with tests | built, from the [project template](https://github.com/dhanlobhehrishikesh07/project-template) |
 | Automatic repository check | built |
 | Studies [S001](RESEARCH/studies/S001_foundations_and_data/STUDY.md) (data) and [S002](RESEARCH/studies/S002_order_flow_and_price_formation/STUDY.md) (order flow) | planned, nothing measured |
+| Study [S003](RESEARCH/studies/S003_trend_fatigue/STUDY.md) (trend fatigue, redo of earlier work) | planned, old claims unverified |
 | Collector, backtester, strategies, live trading | not built |
 
 ### Read further

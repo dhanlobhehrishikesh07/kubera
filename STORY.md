@@ -60,3 +60,6 @@ First small part of collector step 1: CODE/collector/session_tag.py, with tests.
 
 ## 2026-12-31 · Old trend fatigue work saved (v012)
 The owner's earlier Airplane Fatigue Model (code and data lost) was written down from its old slides in [the idea page](MAPS/strategies/ideas/IDEA_trend_fatigue.md). Old accuracy figures are unverified. Nothing built or tested.
+
+## 2026-12-31 · Trend fatigue becomes study S003 (v013)
+Old claims filed as evidence V001. [Study](RESEARCH/studies/S003_trend_fatigue/STUDY.md), specification and plan written. An illustration on made-up prices showed how a future-seeing filter can fake accuracy. Nothing measured on market data.

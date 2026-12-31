@@ -21,6 +21,16 @@ flowchart TB
     G4{"G004 build a strategy?"}:::plan
     E004 --> G3 --> E005 --> G4
   end
+  subgraph TF["Trend fatigue research S003"]
+    E007["E007 future leak test"]:::next
+    G5{"G005 code trusted?"}:::plan
+    G6{"G006 enough history?"}:::plan
+    G7{"G007 beats baselines?"}:::plan
+    G8{"G008 pays after costs?"}:::plan
+    E007 --> G5 --> G6 --> G7 --> G8
+  end
+  T001 --> E007
+  G8 -- go --> P2
   T001 --> E001
   T001 --> E004
   DC["Data collection plan reviewed"]:::done --> DC1["Collector step 1: frame on made-up data"]:::next
@@ -46,3 +56,5 @@ Main figure: [Black box](BLACKBOX.md)
 Data collection plan: [RESEARCH/data_collection](../RESEARCH/data_collection/README.md)
 
 Parked idea: [multi-valve market twin](strategies/ideas/IDEA_multivalve_twin.md)
+
+Trend fatigue: [plan](../RESEARCH/studies/S003_trend_fatigue/PLAN.md)

@@ -17,3 +17,5 @@ flowchart LR
   R -- passes --> PT["Paper trade"] --> LV["Live with safety limits"]
   LV -- "fills and results" --> ST
 ```
+
+Trend fatigue (S003) is one strategy plug-in: it reads closed candles from the local store. [Spec](../RESEARCH/studies/S003_trend_fatigue/SPEC.md).
